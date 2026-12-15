@@ -61,7 +61,7 @@ Pixel art generated with PixelLab. Sound effects synthesized in code.
     <td>Electron, TypeScript, Three.js</td>
   </tr>
   <tr>
-    <td><b>TTF Auto Flow</b></td>
+    <td><b>SinkaLens</b></td>
     <td>Chrome extension that turns product photos into creative briefs and prompts using a local LLM.</td>
     <td>TypeScript, Vite, Ollama</td>
   </tr>
