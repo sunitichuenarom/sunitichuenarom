@@ -2,9 +2,10 @@
 
 <div align="center">
 
+<a href="https://suniti-chuenarom.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-22D3EE?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/suniti-chuenarom/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://w8-dig.netlify.app"><img src="https://img.shields.io/badge/Play-W8%20DIG-8B5CF6?style=for-the-badge" alt="Play W8 DIG"></a>
-<img src="https://img.shields.io/badge/Location-Thailand-0EA5E9?style=for-the-badge" alt="Location: Thailand">
+<img src="https://img.shields.io/badge/Location-Bangkok%2C%20Thailand-0EA5E9?style=for-the-badge" alt="Location: Bangkok, Thailand">
 
 </div>
 
@@ -66,7 +67,7 @@ Pixel art generated with PixelLab. Sound effects synthesized in code.
     <td>TypeScript, Vite, Ollama</td>
   </tr>
   <tr>
-    <td><b>Space Resume</b></td>
+    <td><b><a href="https://suniti-chuenarom.netlify.app/">Space Resume</a></b></td>
     <td>Résumé site with a 3D space theme, in English and Thai.</td>
     <td>Next.js 16, React 19, Three.js, Tailwind CSS 4</td>
   </tr>
